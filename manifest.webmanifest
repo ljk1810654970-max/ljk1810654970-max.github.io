@@ -1,0 +1,17 @@
+{
+  "name": "饭友点单",
+  "short_name": "点单",
+  "description": "朋友点餐、厨师看单和采购汇总的小工具",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#243b35",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
